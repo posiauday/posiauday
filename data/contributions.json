@@ -1,16 +1,16 @@
 {
  "username": "posiauday",
  "sample": false,
- "fetched_at": "2026-11-28T15:33:36+00:00",
+ "fetched_at": "2026-11-29T15:35:52+00:00",
  "stats": {
-  "total": 689,
-  "current_streak": 18,
-  "longest_streak": 18,
+  "total": 690,
+  "current_streak": 19,
+  "longest_streak": 19,
   "best_day": {
    "date": "2026-10-10",
    "count": 73
   },
-  "active_days": 63,
+  "active_days": 64,
   "monthly": {
    "2025-11": 0,
    "2025-12": 0,
@@ -24,45 +24,10 @@
    "2026-08": 0,
    "2026-09": 122,
    "2026-10": 495,
-   "2026-11": 72
+   "2026-11": 73
   }
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1880,6 +1845,11 @@
   },
   {
    "date": "2026-11-28",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
    "count": 0,
    "level": 0
   }
