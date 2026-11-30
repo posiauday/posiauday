@@ -1,16 +1,16 @@
 {
  "username": "posiauday",
  "sample": false,
- "fetched_at": "2026-11-29T15:35:52+00:00",
+ "fetched_at": "2026-11-30T19:17:00+00:00",
  "stats": {
-  "total": 690,
-  "current_streak": 19,
-  "longest_streak": 19,
+  "total": 691,
+  "current_streak": 20,
+  "longest_streak": 20,
   "best_day": {
    "date": "2026-10-10",
    "count": 73
   },
-  "active_days": 64,
+  "active_days": 65,
   "monthly": {
    "2025-11": 0,
    "2025-12": 0,
@@ -24,7 +24,7 @@
    "2026-08": 0,
    "2026-09": 122,
    "2026-10": 495,
-   "2026-11": 73
+   "2026-11": 74
   }
  },
  "days": [
@@ -1850,6 +1850,11 @@
   },
   {
    "date": "2026-11-29",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-30",
    "count": 0,
    "level": 0
   }
